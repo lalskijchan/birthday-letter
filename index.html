@@ -13,16 +13,10 @@
       <p class="eyebrow">Per Francesca</p>
       <h1>Una lettera<br>per te</h1>
       <p class="entry-copy">Inquadra il codice per aprire la tua lettera.</p>
-      <div class="qr-frame">
-        <img
-          src="https://api.qrserver.com/v1/create-qr-code/?size=420x420&amp;margin=12&amp;data=https%3A%2F%2Flalskijchan.github.io%2Fbirthday-letter%2Fletter.html"
-          alt="Codice QR per aprire la lettera"
-          width="280"
-          height="280"
-        >
-      </div>
+      <div class="qr-frame" id="qr-code" aria-label="Codice QR per aprire la lettera"></div>
       <a class="open-link" href="letter.html">Apri la lettera</a>
       <p class="entry-footnote">Un piccolo pensiero, tutto per te.</p>
     </main>
+    <script src="qr-code.js"></script>
   </body>
 </html>

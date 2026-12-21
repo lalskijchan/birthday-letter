@@ -72,7 +72,7 @@ h1 {
   background: #fff;
 }
 
-.qr-frame img {
+.qr-frame svg {
   display: block;
   width: 100%;
   height: auto;
